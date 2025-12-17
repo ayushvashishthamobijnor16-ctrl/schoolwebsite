@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.clock {
+    font-size: 1.3em;
+    color: whitesmoke;
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding: 20px;
+    background-color: darkcyan;
+    width: 100%;
+}
+
